@@ -46,6 +46,27 @@ python scripts/report_format_fix.py --check <报告.docx>   # 自检：空行/�
 
 `set_table_borders` / `set_doc_borders` / `set_row_height` / `unify_row_heights` / `set_doc_portrait` / `clone_row` / `fill_row` / `set_cell_text` / `read_table_structure` / `col_header_names`。
 
+## align_one_page.py — 一页式报告单规格校正（原位改）
+
+只动「8 行 5 列且含空气收集器类型」的化学因素单；4 列的物理因素单自动跳过，不会误改。
+
+```bash
+python scripts/align_one_page.py <成品.docx> --dry        # 预演
+python scripts/align_one_page.py <成品.docx>              # 字段表 1068/667/3658/1044/2750，内嵌表 1054/2115/3903/1129/986，行高 680/567/397
+python scripts/align_one_page.py <成品.docx> 624,567,391  # 一页塞不下时整份统一降级
+```
+
+## merge_measure_date.py — 物理因素单合行
+
+把被拆成两行的「测量地点 / 测量日期」合并回母版单行 6 行结构，返回合并张数。
+
+## fix_footer_total.py / foot_check.py — 页脚与页码
+
+```bash
+python scripts/fix_footer_total.py <成品.docx> 108   # 页脚「共 N 页」的 N ＝ 最大印刷页码
+python scripts/foot_check.py <成品.pdf>             # 核对每页印刷页码连续、总数一致
+```
+
 ## oel_lookup.py — 限值/方法/法规查询
 
 见 `rules/04-内容硬规则.md` 的查询命令。数据文件在 `skill/assets/data/`。

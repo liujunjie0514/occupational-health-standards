@@ -290,6 +290,36 @@ KEYS = ('grid', 'tblW', 'layout', 'h_title', 'h_sub', 'h_header', 'h_data',
         'sz_sub', 'sz_header', 'sz_data', 'font')
 
 
+def _field_variants(spec):
+    """母版字段表的全部合法变体（grid 元组集合）。
+
+    母版自身有多种形态：5 列标准表、4 列物理因素表（噪声/高温/紫外/工频/
+    照明/风速），以及列宽微变体。只认众数会把合法变体判成「不符合」。
+    """
+    import ast
+    out = set()
+    for k in (spec.get('field_variants') or {}):
+        try:
+            out.add(tuple(ast.literal_eval(k)))
+        except (ValueError, SyntaxError):
+            continue
+    if spec.get('fields'):
+        out.add(tuple(spec['fields'][0]['grid']))
+    return out
+
+
+def _variant_rows(spec):
+    """grid → 母版该类表允许的行数集合（4 列物理因素表本就是 6 行）。"""
+    import ast
+    out = {}
+    for k, v in (spec.get('field_variants_rows') or {}).items():
+        try:
+            out[tuple(ast.literal_eval(k))] = set(v)
+        except (ValueError, SyntaxError):
+            continue
+    return out
+
+
 def check(path, spec):
     got = scan(path)
     problems, notes = [], []
@@ -297,7 +327,8 @@ def check(path, spec):
         kind = '内嵌表' if ref['nested'] else '独立表'
         cand = [r for r in got['results'] if r['nested'] == ref['nested']]
         if not cand:
-            problems.append('缺少%s（模板有此形态）' % kind)
+            # 形态选择不是规格错误：本项目可能全用内嵌表，也可能全用独立表。
+            notes.append('成品无「%s」形态（母版有该形态，本项目未采用）' % kind)
             continue
         notes.append('%s %d 张，比对基准 %d 行' % (kind, len(cand), ref['rows']))
         for i, r in enumerate(cand, 1):
@@ -310,11 +341,24 @@ def check(path, spec):
 
     if spec.get('fields'):
         ref = spec['fields'][0]
+        variants = _field_variants(spec)
+        vrows = _variant_rows(spec)
         for i, f in enumerate(got['fields'], 1):
-            if f['rows'] != ref['rows']:
-                problems.append('字段表#%d 行数 %d ≠ 模板 %d' % (i, f['rows'], ref['rows']))
-            if f['grid'] != ref['grid']:
-                problems.append('字段表#%d 列宽 %s ≠ 模板 %s' % (i, f['grid'], ref['grid']))
+            g = tuple(f['grid'])
+            if f['rows'] > 10:
+                # 多页式：一张外层大表装多张单，行数天然不等于 8，
+                # 行数与页块内部规格由 audit 按页块校验。
+                notes.append('字段表#%d 多页合表 %d 行（按页块校验，不按 8 行断言）'
+                             % (i, f['rows']))
+                continue
+            if g not in variants:
+                problems.append('字段表#%d 列宽 %s 不在母版变体 %s'
+                                % (i, f['grid'], sorted(variants)))
+                continue
+            allow = vrows.get(g)
+            if allow and f['rows'] not in allow:
+                problems.append('字段表#%d 行数 %d 不在母版该形态允许值 %s'
+                                % (i, f['rows'], sorted(allow)))
     return problems, notes
 
 
