@@ -85,3 +85,12 @@ python scripts/check_page_header.py                        # 体检：页首三�
 ## oel_lookup.py — 限值/方法/法规查询
 
 见 `rules/04-内容硬规则.md` 的查询命令。数据文件在 `skill/assets/data/`。
+
+## 行距压缩 + 补表头流水线（报告单多页式，2026-12-03）
+
+顺序：`compact_rows` → `fix_inline_result` → `no_split_rows` → 转 PDF → `fix_head_pdf`（迭代到 0 缺表头）→ `fix_footer_total` → `fix_toc2` → `fix_refs2` → 转 PDF → `check_page_header` + `final_check` + 两条闸门。
+
+- `compact_rows.py`：压多页大表行距（trHeight 391→290、列名 567→440、部门标题 620 保 14pt、单号 320 保 20pt）。
+- `no_split_rows.py`：全表加 `w:cantSplit`，禁止单行跨页。
+- `fix_head_pdf.py`：按 PDF 页首迭代补「单号 + 部门标题（续）+ 列名」，`--dry` 只看清单。
+- `row_pages.ps1`：Word COM 精确取每段页码（备用路线，2m42s/轮）。
