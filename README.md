@@ -50,6 +50,9 @@ python scripts/reportform_spec.py --check <成品.docx> --spec skill/assets/data
 ## 常用命令
 
 ```bash
+# 踩到坑：先修好，再用一条命令入库（自动提交+推送）
+python scripts/pitfall.py --cat 版式 --title "行高塌陷" --wrong "只改 trHeight" --right "同时写 hRule=atLeast"
+
 # 查职业接触限值（化学/粉尘/物理因素/所内能力）
 python scripts/oel_lookup.py 锰及其无机化合物
 
@@ -69,3 +72,15 @@ python scripts/reportform_spec.py --extract <母版.docx> -o skill/assets/data/s
 > GB 标准原文有版权，本仓库为私有，仅供本人查阅，勿外传。
 
 本仓库为私有仓库，仅供本人与 WorkBuddy 使用。
+
+## 让规则库持续生长
+
+**同一条提醒说到第二遍，就是 `rules/02-反复踩坑清单.md` 里缺了一条。**
+
+所以你每指出一次"这个又错了"，同一轮内会走完三步：**改对 → 记一条（现象 / 错误做法 / 正确做法）→ 推送**。记一条只用一条命令，格式与位置由脚本保证：
+
+```bash
+python scripts/pitfall.py --cat 版式 --title "行高塌陷" --wrong "只改 trHeight" --right "同时写 hRule=atLeast"
+```
+
+清单从 59 条起步，每返工一次长一条，需要你重复提醒的次数就少一次。这一条已经写进用户级强制记忆与 `rules/00-开工卡.md` 的"收尾必做"，不靠临场自觉。

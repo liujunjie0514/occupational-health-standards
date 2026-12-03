@@ -1,6 +1,20 @@
-# 校验闸门脚本
+# 脚本
 
-交付前必跑。四个脚本均为通用工具（与具体项目无关），可直接 `import` 或命令行调用。原始脱敏副本在 `skill/scripts/`。
+两类：**交付闸门**（前四个，交付前必跑）与**库维护**（`pitfall.py`，踩坑当天必跑）。均为通用工具（与具体项目无关），可直接 `import` 或命令行调用。原始脱敏副本在 `skill/scripts/`。
+
+## pitfall.py — 踩坑入库（库维护，唯一入口）
+
+用户每指出一次"这个又错了"，先修好，再用它记一条并推送：
+
+```bash
+python scripts/pitfall.py --list                       # 看各分组现有条数
+python scripts/pitfall.py --cat 版式 --title "行高塌陷" \
+    --wrong "只改 trHeight 不写 hRule" --right "同时写 hRule=atLeast"   # 写入+提交+推送
+python scripts/pitfall.py ... --dry                    # 只看插入位置，不写
+python scripts/pitfall.py ... --no-push                # 写入并提交，暂不推
+```
+
+分组：`流程 / 版式 / 结构 / 内容 / 技术`。脚本自动定位分组末尾、去重、统一句式，并显式禁用代理后推送（本机代理对 github 返回 502，见 `SYNC.md` 第五节）。
 
 ## reportform_spec.py — 报告单规格抽取/校验/对比（核心闸门）
 
