@@ -42,4 +42,18 @@ python scripts/reportform_spec.py --check <成品.docx> --spec skill/assets/data
 3. **改前备份、改后验证**：可回滚、可逐页对比。
 4. **只存规则与工具，不存真实数据**：企业名、项目号、检测数据均已脱敏。
 
+## 不包含什么
+
+空白模板原件（JSJL-001~038、ZLJL-201~234、报告母版 docx）、真实样例与采样计划模板**未入库**——属机构内部文件。安装技能后需从本机原技能目录复制回 `skill/assets/templates/`、`skill/assets/samples/`。详见 [`skill/README.md`](skill/README.md)。
+
+## 常用命令
+
+```bash
+# 查职业接触限值（化学/粉尘/物理因素/所内能力）
+python scripts/oel_lookup.py 锰及其无机化合物
+
+# 从母版重新提取版式指纹（母版更新后才需要跑）
+python scripts/reportform_spec.py --extract <母版.docx> -o skill/assets/data/spec_master_reportform.json
+```
+
 本仓库为私有仓库，仅供本人与 WorkBuddy 使用。

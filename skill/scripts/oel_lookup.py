@@ -16,7 +16,14 @@ import json
 import sys
 from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "assets" / "data"
+_HERE = Path(__file__).resolve().parent
+# 兼容两种布局：技能包 <skill>/scripts -> <skill>/assets/data
+#              仓库   <repo>/scripts  -> <repo>/skill/assets/data
+_CANDIDATES = [
+    _HERE.parent / "assets" / "data",
+    _HERE.parent / "skill" / "assets" / "data",
+]
+DATA_DIR = next((p for p in _CANDIDATES if p.is_dir()), _CANDIDATES[0])
 
 
 def load(name):

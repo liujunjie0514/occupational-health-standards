@@ -6,8 +6,8 @@
 
 | 文件类型 | 编号格式 | 示例 |
 |---|---|---|
-| 现场采样与测量方案 | `BHLWS-JC-YYYY-NNN` | BHLWS-JC-2026-115 |
-| 职业病危害因素检测报告 | `BHLWS-JC-YYYY-NNN` | BHLWS-JC-2026-001 |
+| 现场采样与测量方案 | `BHLWS-JC-YYYY-NNN` | BHLWS-JC-YYYY-NNN |
+| 职业病危害因素检测报告 | `BHLWS-JC-YYYY-NNN` | BHLWS-JC-YYYY-001 |
 | 职业病危害现状评价报告 | `BHLWS-XP-YYYY-NNN` | BHLWS-XP-YYYY-NNN（〔某企业A〕为 BHLWS-XP-YYYY-NNN） |
 
 - 方案与检测报告共用 JC 序列；现状评价报告用 XP 序列。
