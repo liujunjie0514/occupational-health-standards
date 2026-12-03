@@ -94,3 +94,9 @@ python scripts/check_page_header.py                        # 体检：页首三�
 - `no_split_rows.py`：全表加 `w:cantSplit`，禁止单行跨页。
 - `fix_head_pdf.py`：按 PDF 页首迭代补「单号 + 部门标题（续）+ 列名」，`--dry` 只看清单。
 - `row_pages.ps1`：Word COM 精确取每段页码（备用路线，2m42s/轮）。
+- `unbold_date.py`：部门标题的字重校正——主体加粗、`（M月D日）` 常规、`（续）` 随主体。按日期片段拆 run 并写 `w:b val=0`，幂等；改后转 PDF 页数应完全不变。
+
+## 表头字重
+
+标题日期跟主体同 run 会一起加粗。规则细节见 `rules/05-报告单版式.md`「表头字重」节。
+
