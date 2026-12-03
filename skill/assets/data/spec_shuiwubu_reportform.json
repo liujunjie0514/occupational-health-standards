@@ -1,0 +1,219 @@
+{
+ "source": "scripts/_zsh_data/tpl_tpl.docx",
+ "results": [
+  {
+   "nested": false,
+   "rows": 253,
+   "grid": [
+    1204,
+    2228,
+    3613,
+    1112,
+    1030
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 624,
+   "h_header": 567,
+   "h_data": 397,
+   "h_blank_tail": 397,
+   "hdr_top": null,
+   "hdr_bottom": null,
+   "sub_top": 12,
+   "sub_bottom": null,
+   "data_bottom": 12,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": "28",
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ],
+   "variants": 3
+  },
+  {
+   "nested": true,
+   "rows": 30,
+   "grid": [
+    1215,
+    2217,
+    3613,
+    1112,
+    1030
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 425,
+   "h_blank_tail": 437,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": "28",
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ],
+   "variants": 2
+  }
+ ],
+ "fields": [],
+ "all_results": [
+  {
+   "nested": false,
+   "rows": 253,
+   "grid": [
+    1204,
+    2228,
+    3613,
+    1112,
+    1030
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 624,
+   "h_header": 567,
+   "h_data": 397,
+   "h_blank_tail": 397,
+   "hdr_top": null,
+   "hdr_bottom": null,
+   "sub_top": 12,
+   "sub_bottom": null,
+   "data_bottom": 12,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": "28",
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 179,
+   "grid": [
+    1215,
+    2217,
+    3613,
+    1112,
+    1030
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": null,
+   "h_sub": null,
+   "h_header": 680,
+   "h_data": 454,
+   "h_blank_tail": 454,
+   "hdr_top": null,
+   "hdr_bottom": 2,
+   "data_bottom": 12,
+   "sz_header": "28",
+   "sz_data": "28",
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": true,
+   "rows": 30,
+   "grid": [
+    1215,
+    2217,
+    3613,
+    1112,
+    1030
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 425,
+   "h_blank_tail": 437,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": "28",
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 9,
+   "grid": [
+    1068,
+    718,
+    1276,
+    2331,
+    731,
+    313,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": null,
+   "h_sub": null,
+   "h_header": 9092,
+   "h_data": null,
+   "h_blank_tail": 737,
+   "hdr_top": 4,
+   "hdr_bottom": null,
+   "sz_header": "28",
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": true,
+   "rows": 12,
+   "grid": [
+    1142,
+    2337,
+    3488,
+    1112,
+    1005
+   ],
+   "tblW": 9084,
+   "layout": "fixed",
+   "h_title": null,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_blank_tail": null,
+   "hdr_top": 2,
+   "hdr_bottom": null,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": 12,
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": "28",
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  }
+ ],
+ "all_fields": []
+}

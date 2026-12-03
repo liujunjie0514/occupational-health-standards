@@ -1,0 +1,34 @@
+{
+ "source": "GBZ 2.1-2019 工作场所有害因素职业接触限值 第1部分：化学有害因素",
+ "label": "生物因素",
+ "count": 3,
+ "items": [
+  {
+   "no": 1,
+   "name": "白僵蚕地子",
+   "en": "Beaiiveria bassiana",
+   "cas": "—",
+   "effect": "—",
+   "remark": "—",
+   "twa": null
+  },
+  {
+   "no": 2,
+   "name": "枯草杆菌蛋白酶",
+   "en": "Subtil i sins",
+   "cas": "1395-21-7；9014-01-1",
+   "effect": "—",
+   "remark": "敏",
+   "twa": null
+  },
+  {
+   "no": 3,
+   "name": "工业酶",
+   "en": "Industiial enzyme",
+   "cas": "一",
+   "effect": "肺功能下降",
+   "remark": "敏",
+   "twa": null
+  }
+ ]
+}

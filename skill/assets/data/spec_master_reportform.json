@@ -1,0 +1,2208 @@
+{
+ "source": "~/.workbuddy/skills/occupational-health/assets/templates/报告母版/定期和其他检测报告模板(带报告单).docx",
+ "results": [
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ],
+   "variants": 26
+  }
+ ],
+ "fields": [
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  }
+ ],
+ "field_variants": {
+  "(1068, 667, 3658, 1044, 2750)": 26,
+  "(1068, 4325, 1044, 2750)": 4,
+  "(1068, 649, 3676, 1044, 2750)": 1,
+  "(1068, 718, 3607, 1044, 2750)": 16
+ },
+ "all_results": [
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": null,
+   "h_data_set": [],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": null,
+   "h_data_set": [],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": null,
+   "h_data_set": [],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": null,
+   "h_data_set": [],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  },
+  {
+   "nested": false,
+   "rows": 33,
+   "grid": [
+    1054,
+    1747,
+    4271,
+    1129,
+    986
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "h_title": 680,
+   "h_sub": 680,
+   "h_header": 567,
+   "h_data": 397,
+   "h_data_set": [
+    [
+     397,
+     4
+    ]
+   ],
+   "h_blank_tail": 397,
+   "hdr_top": 2,
+   "hdr_bottom": 4,
+   "sub_top": 12,
+   "sub_bottom": 2,
+   "data_bottom": null,
+   "sz_title": "44",
+   "sz_sub": "28",
+   "sz_header": null,
+   "sz_data": null,
+   "font": [
+    "Times New Roman",
+    "仿宋_GB2312"
+   ]
+  }
+ ],
+ "all_fields": [
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    4325,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    10303
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 4,
+    "检测结果": 5
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    4325,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    10776
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 4,
+    "检测结果": 5
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    10299
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    10299
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    10299
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    10299
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9819
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 7,
+   "grid": [
+    1068,
+    649,
+    3676,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    10789
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 5,
+    "检测结果": 6
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    9811
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 8,
+   "grid": [
+    1068,
+    667,
+    3658,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    340,
+    8856
+   ],
+   "marks": {
+    "用人单位": 0,
+    "依据": 6,
+    "检测结果": 7
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11253
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11256
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11253
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11284
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11266
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    4325,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    10771
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11242
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    4325,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11243
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11256
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11266
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    10756
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11261
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    10765
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11261
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    11261
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    10777
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  },
+  {
+   "rows": 6,
+   "grid": [
+    1068,
+    718,
+    3607,
+    1044,
+    2750
+   ],
+   "tblW": 9187,
+   "layout": "fixed",
+   "row_h": [
+    340,
+    340,
+    340,
+    340,
+    340,
+    10765
+   ],
+   "marks": {
+    "用人单位": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "source": "GBZ 2.1-2019 工作场所有害因素职业接触限值 第1部分：化学有害因素",
+ "label": "粉尘",
+ "count": 51,
+ "items": [
+  {
+   "no": 1,
+   "name": "白云石粉尘",
+   "en": "Dolomite dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": 4.0
+  },
+  {
+   "no": 2,
+   "name": "玻璃钢粉尘",
+   "en": "Fiberglass reinforced plastic dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 3.0,
+   "resp": null
+  },
+  {
+   "no": 3,
+   "name": "茶尘",
+   "en": "Tea dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 2.0,
+   "resp": null
+  },
+  {
+   "no": 4,
+   "name": "沉淀SiO2（白炭黑）",
+   "en": "Precipitated silica dust",
+   "cas": "112926-00-8",
+   "effect": "一",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 5,
+   "name": "大理石粉尘（碳酸钙）",
+   "en": "Marble dust",
+   "cas": "(1317-65-3)",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": 4.0
+  },
+  {
+   "no": 6,
+   "name": "电焊烟尘",
+   "en": "Welding hnne",
+   "cas": "—",
+   "effect": "G2B",
+   "remark": "",
+   "total": 4.0,
+   "resp": null
+  },
+  {
+   "no": 7,
+   "name": "二氧化钛粉尘",
+   "en": "Tita mum dioxide dust",
+   "cas": "13463-67-7",
+   "effect": "G2B",
+   "remark": "",
+   "total": 8.0,
+   "resp": null
+  },
+  {
+   "no": 8,
+   "name": "沸石粉尘",
+   "en": "Zeolite dust",
+   "cas": "—",
+   "effect": "G1",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 9,
+   "name": "酚醛树酯粉尘",
+   "en": "Phenolic aldehyde resin dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 6.0,
+   "resp": null
+  },
+  {
+   "no": 10,
+   "name": "工业酶混合尘",
+   "en": "Industi ial enzyme -c ontaining dust",
+   "cas": "—",
+   "effect": "敏",
+   "remark": "",
+   "total": 2.0,
+   "resp": null
+  },
+  {
+   "no": 11,
+   "name": "谷物粉尘（游离SiO?含量＜10%）",
+   "en": "Grain dust(fiee SiO2< 10%)",
+   "cas": "—",
+   "effect": "敏",
+   "remark": "",
+   "total": 4.0,
+   "resp": null
+  },
+  {
+   "no": 12,
+   "name": "硅灰石粉尘",
+   "en": "Wollastonite dust",
+   "cas": "13983-17-0",
+   "effect": "一",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 13,
+   "name": "硅藻土粉尘（游离SiO?含量＜10%）",
+   "en": "Diatomite dust(fi ee SiO? V10%)",
+   "cas": "61790-53-2",
+   "effect": "—",
+   "remark": "",
+   "total": 6.0,
+   "resp": null
+  },
+  {
+   "no": 14,
+   "name": "过氯酸铉粉尘",
+   "en": "Anunoniiun Perclilorate",
+   "cas": "7790-98-9",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": null
+  },
+  {
+   "no": 15,
+   "name": "滑石粉尘（游离SiO2含量＜10%）",
+   "en": "Talc dust (fiee SiO2< 10%)",
+   "cas": "14807-96-6",
+   "effect": "一",
+   "remark": "",
+   "total": 3.0,
+   "resp": 1.0
+  },
+  {
+   "no": 16,
+   "name": "活性炭粉尘",
+   "en": "Active carbon dust",
+   "cas": "64365-11-3",
+   "effect": "—",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 17,
+   "name": "聚丙烯粉尘",
+   "en": "Polypropylene dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 18,
+   "name": "聚丙烯腊纤维粉尘",
+   "en": "Polyaciylonitiile fiber dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 2.0,
+   "resp": null
+  },
+  {
+   "no": 19,
+   "name": "聚氯乙烯粉尘",
+   "en": "Polyvinyl chloride (PVC) dust",
+   "cas": "9002-86-2",
+   "effect": "—",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 20,
+   "name": "聚乙烯粉尘",
+   "en": "Polyetliylene dust",
+   "cas": "9002-88-4",
+   "effect": "—",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 21,
+   "name": "铝尘铝金属、铝合金粉尘氧化铝粉尘",
+   "en": "Ahinuniun dust:\nMetal & alloys dust\nAlununiiun oxide dust",
+   "cas": "7429-90-5",
+   "effect": "—",
+   "remark": "",
+   "total": null,
+   "resp": null
+  },
+  {
+   "no": 22,
+   "name": "麻尘（游离SiO2含量＜10%）亚麻黄麻芒麻",
+   "en": "Flax, jute and ramie dust\n(fi ee SiO2<10%)\nFlax\nJute\nRamie",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": null,
+   "resp": null
+  },
+  {
+   "no": 23,
+   "name": "煤尘（游离SiO2含量＜10%）",
+   "en": "Coal dust(fiee SiO^VlO%)",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 4.0,
+   "resp": 2.5
+  },
+  {
+   "no": 24,
+   "name": "棉尘",
+   "en": "Cotton dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 1.0,
+   "resp": null
+  },
+  {
+   "no": 25,
+   "name": "木粉尘（硬）",
+   "en": "Wood dust",
+   "cas": "—",
+   "effect": "G1：敏",
+   "remark": "",
+   "total": 3.0,
+   "resp": null
+  },
+  {
+   "no": 26,
+   "name": "凝聚SiO2粉尘",
+   "en": "Condensed silica dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 1.5,
+   "resp": 0.5
+  },
+  {
+   "no": 27,
+   "name": "膨润土粉尘",
+   "en": "Bentoiiite dust",
+   "cas": "1302-78-9",
+   "effect": "—",
+   "remark": "",
+   "total": 6.0,
+   "resp": null
+  },
+  {
+   "no": 28,
+   "name": "皮毛粉尘",
+   "en": "Fur dust",
+   "cas": "—",
+   "effect": "敏",
+   "remark": "",
+   "total": 8.0,
+   "resp": null
+  },
+  {
+   "no": 29,
+   "name": "人造矿物纤维绝热棉粉尘（玻璃棉、矿渣棉、岩棉）",
+   "en": "Man-made mineral fiber insulation wools ( Glass wool, Slag wool, Rock wool)",
+   "cas": "—",
+   "effect": "",
+   "remark": "",
+   "total": null,
+   "resp": null
+  },
+  {
+   "no": 30,
+   "name": "桑蚕丝尘",
+   "en": "Mulbeny silk dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": null
+  },
+  {
+   "no": 31,
+   "name": "砂轮磨尘",
+   "en": "Grinding wheel dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": null
+  },
+  {
+   "no": 32,
+   "name": "石膏粉尘",
+   "en": "Gypsum dust",
+   "cas": "10101-41-4",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": 4.0
+  },
+  {
+   "no": 33,
+   "name": "石灰石粉尘",
+   "en": "Limestone dust",
+   "cas": "1317-65-3",
+   "effect": "——",
+   "remark": "",
+   "total": 8.0,
+   "resp": 4.0
+  },
+  {
+   "no": 34,
+   "name": "石棉（石棉含量＞10%）粉尘纤维",
+   "en": "Asbestos (Asbestos>10%) dust\nAsbestos fibre",
+   "cas": "1332-21-4",
+   "effect": "G1",
+   "remark": "",
+   "total": null,
+   "resp": null
+  },
+  {
+   "no": 35,
+   "name": "石墨粉尘",
+   "en": "Giaphite dust",
+   "cas": "7782-42-5",
+   "effect": "—",
+   "remark": "",
+   "total": 4.0,
+   "resp": 2.0
+  },
+  {
+   "no": 36,
+   "name": "水泥粉尘（游离SiO2含量＜10%）",
+   "en": "Cement dust (fiee SiO?<10%)",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 4.0,
+   "resp": 1.5
+  },
+  {
+   "no": 37,
+   "name": "炭黑粉尘",
+   "en": "Carbon black dust",
+   "cas": "1333-86-4",
+   "effect": "G2B",
+   "remark": "",
+   "total": 4.0,
+   "resp": null
+  },
+  {
+   "no": 38,
+   "name": "碳化硅粉尘",
+   "en": "Silicon carbide dust",
+   "cas": "409-21-2",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": 4.0
+  },
+  {
+   "no": 39,
+   "name": "碳纤维粉尘",
+   "en": "Carbon fiber dust",
+   "cas": "——",
+   "effect": "—",
+   "remark": "",
+   "total": 3.0,
+   "resp": null
+  },
+  {
+   "no": 40,
+   "name": "矽尘（10%＜游离SiO2含量≤50%）",
+   "en": "Silica dust (10%<free SiO2<=50%)",
+   "cas": "14808-60-7",
+   "effect": "G1（结晶型）",
+   "remark": "总尘/呼尘",
+   "total": 1.0,
+   "resp": 0.7
+  },
+  {
+   "no": 41,
+   "name": "矽尘（50%＜游离SiO2含量≤80%）",
+   "en": "Silica dust (50%<free SiO2<=80%)",
+   "cas": "14808-60-7",
+   "effect": "G1（结晶型）",
+   "remark": "总尘/呼尘",
+   "total": 0.7,
+   "resp": 0.3
+  },
+  {
+   "no": 42,
+   "name": "矽尘（游离SiO2含量＞80%）",
+   "en": "Silica dust (free SiO2>80%)",
+   "cas": "14808-60-7",
+   "effect": "G1（结晶型）",
+   "remark": "总尘/呼尘",
+   "total": 0.5,
+   "resp": 0.2
+  },
+  {
+   "no": 41,
+   "name": "稀土粉尘（游离SiO2含量＜10%）",
+   "en": "Rare 一 eartli dust (fi ee SiO2<10%)",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 2.5,
+   "resp": null
+  },
+  {
+   "no": 42,
+   "name": "洗衣粉混合尘",
+   "en": "Detergent mixed dust",
+   "cas": "—",
+   "effect": "",
+   "remark": "",
+   "total": 1.0,
+   "resp": null
+  },
+  {
+   "no": 43,
+   "name": "烟草尘",
+   "en": "Tobacco dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 2.0,
+   "resp": null
+  },
+  {
+   "no": 44,
+   "name": "萤石混合性粉尘",
+   "en": "Fluorspar mixed dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 1.0,
+   "resp": 0.7
+  },
+  {
+   "no": 45,
+   "name": "云母粉尘",
+   "en": "Mica dust",
+   "cas": "12001-26-2",
+   "effect": "—",
+   "remark": "",
+   "total": 2.0,
+   "resp": 1.5
+  },
+  {
+   "no": 46,
+   "name": "珍珠岩粉尘",
+   "en": "Perlite dust",
+   "cas": "93763-70-3",
+   "effect": "—",
+   "remark": "",
+   "total": 8.0,
+   "resp": 4.0
+  },
+  {
+   "no": 47,
+   "name": "蛭石粉尘",
+   "en": "Vermiculite dust",
+   "cas": "—",
+   "effect": "—",
+   "remark": "",
+   "total": 3.0,
+   "resp": null
+  },
+  {
+   "no": 48,
+   "name": "重晶石粉尘",
+   "en": "Barite dust",
+   "cas": "7727-43-7",
+   "effect": "—",
+   "remark": "",
+   "total": 5.0,
+   "resp": null
+  },
+  {
+   "no": 49,
+   "name": "其他粉尘",
+   "en": "Particles not otherwise regulated",
+   "cas": "—",
+   "effect": "—",
+   "remark": "GBZ 2.1-2019 表2 脚注a：指游离SiO2低于10%，不含石棉和有毒物质，而未制定职业接触限值的粉尘；标准表2未列名的粉尘一律写本名称",
+   "total": 8.0,
+   "resp": null
+  }
+ ]
+}
