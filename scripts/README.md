@@ -67,6 +67,21 @@ python scripts/fix_footer_total.py <成品.docx> 108   # 页脚「共 N 页」�
 python scripts/foot_check.py <成品.pdf>             # 核对每页印刷页码连续、总数一致
 ```
 
+## reflow_pages.py — 按页容量重排，保证每页都有表头（多页式）
+
+规则见 `rules/05` 的「每页必须有表头」。四个脚本是一条流水线：
+
+```bash
+python scripts/reflow_pages.py <成品.docx> --dry          # 只看计划断页数（先备份！）
+python scripts/reflow_pages.py <成品.docx> --cap=13800    # 重排：每页补「单号+标题(续)+列名」
+python scripts/fix_inline_result.py <成品.docx> 23 25 32 38   # 内嵌结果表拆成两页式
+python scripts/fix_refs2.py <成品.docx>                    # 按新 PDF 重算全部「见报告单第X页」
+python scripts/fix_toc2.py <成品.docx>                     # 目录页码按单号回填
+python scripts/check_page_header.py                        # 体检：页首三要素是否齐全
+```
+
+`--cap` 真实容量 14456 twips（页高 16838 − 上下边距各 1191），实际用 **13800** 留约 1.5 行余量；取满容量会因折行行高浮动而后段溢出、反而多出无表头页。`check_page_header.py` 要求页首同时出现单号、列名（字段表页放宽为「用人单位+检测类别」）。
+
 ## oel_lookup.py — 限值/方法/法规查询
 
 见 `rules/04-内容硬规则.md` 的查询命令。数据文件在 `skill/assets/data/`。
