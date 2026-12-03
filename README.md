@@ -12,13 +12,14 @@
 - 交付前有脚本把关，不靠"我以为照模板做了"；
 - 每次新踩的坑用一次提交固化，不再靠记忆。
 
-## 三块内容
+## 四块内容
 
 | 目录 | 作用 | 给谁看 |
 |---|---|---|
 | [`rules/`](rules/) | 规则知识库：开工卡、铁律、踩坑清单、母版规格、版式/内容/计算规则、交付闸门 | 人 + WorkBuddy 每次开工前必读 |
 | [`scripts/`](scripts/) | 校验闸门：交付前自动跑的报告单规格审计与格式自检脚本 | WorkBuddy 交付前必跑 |
 | [`skill/`](skill/) | 可安装技能包：脱敏后的完整 `occupational-health` 技能，可直接替换本地技能目录 | WorkBuddy 安装/更新 |
+| [`standards/`](standards/) | 标准与法规库：法规、GBZ 2.1/2.2 限值、GBZ/T 160/300/189/192 方法、监护、分级、防护，550 份按用途重组 + 全量索引 | 查依据、查方法、查限值 |
 
 ## 怎么用（WorkBuddy 必读）
 
@@ -52,8 +53,19 @@ python scripts/reportform_spec.py --check <成品.docx> --spec skill/assets/data
 # 查职业接触限值（化学/粉尘/物理因素/所内能力）
 python scripts/oel_lookup.py 锰及其无机化合物
 
+# 查标准与法规：仓库里有没有、没有的话在共享盘哪
+python standards/find.py 噪声
+python standards/find.py GBZ188
+python standards/find.py 苯 --in-repo
+
 # 从母版重新提取版式指纹（母版更新后才需要跑）
 python scripts/reportform_spec.py --extract <母版.docx> -o skill/assets/data/spec_master_reportform.json
 ```
+
+## 标准库的收录口径
+
+`standards/` 只放**现行有效、报告真正常用**的文件：作废/废止/征求意见稿一律不收；单文件过大、行业专用设计标准、教材电子书、公众号文章存档不入库，只在 `standards/index.json` 里登记原路径，需要时到内网共享盘取。索引共 5324 份，入库 550 份（约 468 MB）。详见 [`standards/README.md`](standards/README.md)。
+
+> GB 标准原文有版权，本仓库为私有，仅供本人查阅，勿外传。
 
 本仓库为私有仓库，仅供本人与 WorkBuddy 使用。
