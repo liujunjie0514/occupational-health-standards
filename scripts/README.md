@@ -96,6 +96,17 @@ python scripts/check_page_header.py                        # 体检：页首三�
 - `row_pages.ps1`：Word COM 精确取每段页码（备用路线，2m42s/轮）。
 - `unbold_date.py`：部门标题的字重校正——主体加粗、`（M月D日）` 常规、`（续）` 随主体。按日期片段拆 run 并写 `w:b val=0`，幂等；改后转 PDF 页数应完全不变。
 
+## 表头三处规格校正（2026-12-04）
+
+回归母版 680/567 口径，**推翻** `compact_rows.py` 把列名压到 440、部门标题压到 620 的旧做法。规则见 `rules/05-报告单版式.md`「表头三处规格」节。
+
+```bash
+python scripts/fix_title_col_spec.py <成品.docx>   # 标题行 2号字+单倍行距；列名行 固定12磅+行高1cm
+python scripts/fix_dept_spec.py <成品.docx>        # 部门标题行 固定16磅+行高1.2cm
+```
+
+只写字号/行距/行高，不动数据/分页/页脚；跑完必须再跑 `unbold_date.py`。行高加大后页数会增加（津南 111→134），属正常。
+
 ## 表头字重
 
 标题日期跟主体同 run 会一起加粗。规则细节见 `rules/05-报告单版式.md`「表头字重」节。
