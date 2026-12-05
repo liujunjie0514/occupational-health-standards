@@ -3,3 +3,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 _build/
+
+# 项目清单源表副本（二进制，本地保留不入库）
+skill/assets/data/src/
+skill/assets/data/items.json

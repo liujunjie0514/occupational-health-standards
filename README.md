@@ -20,6 +20,7 @@
 | [`scripts/`](scripts/) | 校验闸门：交付前自动跑的报告单规格审计与格式自检脚本 | WorkBuddy 交付前必跑 |
 | [`skill/`](skill/) | 可安装技能包：脱敏后的完整 `occupational-health` 技能，可直接替换本地技能目录 | WorkBuddy 安装/更新 |
 | [`standards/`](standards/) | 标准与法规库：法规、GBZ 2.1/2.2 限值、GBZ/T 160/300/189/192 方法、监护、分级、防护，550 份按用途重组 + 全量索引 | 查依据、查方法、查限值 |
+| [`skill/assets/data/`](skill/assets/data/) | 数据底座：GBZ 2.1/2.2 限值、所内方法清单、**162 项检测项目与采样参数**（JSON + 人读表，均由脚本生成） | 脚本查询，含项目清单库 |
 
 ## 怎么用（WorkBuddy 必读）
 
@@ -55,6 +56,11 @@ python scripts/pitfall.py --cat 版式 --title "行高塌陷" --wrong "只改 tr
 
 # 查职业接触限值（化学/粉尘/物理因素/所内能力）
 python scripts/oel_lookup.py 锰及其无机化合物
+
+# 查检测项目：能不能做、依据、收集器、流量、保存期限、限值（162 项，来自项目清单.xls）
+python scripts/item_lookup.py 六价铬
+python scripts/item_lookup.py --lab 色谱
+python scripts/import_item_list.py              # 项目清单.xls 更新后重建项目库
 
 # 查标准与法规：仓库里有没有、没有的话在共享盘哪
 python standards/find.py 噪声
